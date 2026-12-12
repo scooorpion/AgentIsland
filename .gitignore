@@ -1,0 +1,16 @@
+.build/
+.swiftpm/
+dist/
+.verification/
+.codex/
+.DS_Store
+xcuserdata/
+.env
+.env.*
+*.jsonl
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.p12
+*.pem
